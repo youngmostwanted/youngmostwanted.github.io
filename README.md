@@ -1,5 +1,5 @@
-[about me](https://github.com/user-attachments/files/31565993/index.html)
-<about me>
+[index.html](https://github.com/user-attachments/files/31577736/index.html)
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
