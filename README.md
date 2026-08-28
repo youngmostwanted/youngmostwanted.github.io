@@ -1,5 +1,5 @@
 [about mel](https://github.com/user-attachments/files/31565993/index.html)
-<!doctype html>
+<about me>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
