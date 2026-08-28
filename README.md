@@ -1,4 +1,4 @@
-# youngmostwanted.github.io[index.html](https://github.com/user-attachments/files/31565993/index.html)
+[index.html](https://github.com/user-attachments/files/31565993/index.html)
 <!doctype html>
 <html lang="ru">
 <head>
