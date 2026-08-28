@@ -1,4 +1,4 @@
-[about mel](https://github.com/user-attachments/files/31565993/index.html)
+[about me](https://github.com/user-attachments/files/31565993/index.html)
 <about me>
 <html lang="ru">
 <head>
